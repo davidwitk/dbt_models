@@ -1,8 +1,8 @@
 packages:
 - package: brooklyn-data/dbt_artifacts
   name: dbt_artifacts
-  version: 2.11.1
+  version: 3.0.0
 - package: dbt-labs/dbt_utils
   name: dbt_utils
-  version: 1.4.1
-sha1_hash: e747346908899e2a8c9f217c62e3afe291e3d90e
+  version: 1.4.2
+sha1_hash: 94b7111cd230b2934bb291b84b9db8a7d4b91830
